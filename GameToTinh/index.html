@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hihihiiiii ❤️</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+
+            background:linear-gradient(135deg,#ff8fb1,#ffc3d6);
+
+            height:100vh;
+
+            display:flex;
+
+            justify-content:center;
+
+            align-items:center;
+
+            overflow:hidden;
+
+        }
+
+        .box{
+
+            width:600px;
+
+            background:white;
+
+            border-radius:20px;
+
+            padding:40px;
+
+            text-align:center;
+
+            box-shadow:0 0 30px rgba(0,0,0,.2);
+
+        }
+
+        h1{
+
+            color:#ff1493;
+
+            margin-bottom:20px;
+
+        }
+
+        p{
+
+            font-size:22px;
+
+            margin-bottom:30px;
+
+        }
+
+        button{
+
+            padding:15px 35px;
+
+            border:none;
+
+            border-radius:12px;
+
+            background:#ff1493;
+
+            color:white;
+
+            font-size:20px;
+
+            cursor:pointer;
+
+        }
+
+        button:hover{
+
+            transform:scale(1.1);
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>❤️ Chào em!Ngocxinhhhhh ❤️</h1>
+
+<p id="text">
+bắt đầu thôi nào beNgoc oi.
+</p>
+
+<button onclick="batDau()">
+Bắt đầu
+</button>
+
+</div>
+
+<script>
+
+function batDau(){
+
+let text=document.getElementById("text");
+
+let button=document.querySelector("button");
+
+button.style.display="none";
+
+let story=[
+"😊 Chào Ngọc xinh nhóoo",
+
+"😊 Cảm ơn em đã dành thời gian xem anh làm mấy cái trò này nhe kkk",
+
+"🌷 Mặc dù mình chưa có cơ hội nói chuyện nhiều...",
+
+"☕ Cũng chưa có dịp gặp em ngoài đời...",
+
+"❤️ Nhưng mỗi lần thấy em đăng ảnh là u mê lắm nha",
+
+"✨ Anh biết chắc em cũng khá bận với công việc.",
+
+"🌸 Nên anh cũng không muốn làm phiền em quá nhiều.",
+
+"💌 Chỉ mong sau này mình sẽ có thêm nhiều cơ hội để nói chuyện với nhau.",
+
+"😊 Để anh được hiểu em nhiều hơn.",
+
+"❤️ Và cũng để em hiểu anh nhiều hơn.",
+
+"🌙 Có thể cách anh bắt chuyện chưa thật sự giỏi...",
+
+"💻 Chỉ có lúc ngồi code là anh nghĩ ra được nhiều thứ để nói nói.",
+
+"💻 Chắc là do bệnh nghề nghiệp hhaha.",
+
+"💖 Em thông cảmn nhaa.",
+
+"✨ Cũng cho em biết là lầm này anh nghiêm túc theo đuổi đến cùng đó nhe hiihi...",
+
+"😊 Hy vọng em sẽ được em cho cơ hội...."
+
+]; 
+
+let i=0;
+
+let interval=setInterval(function(){
+
+text.innerHTML=story[i];
+
+i++;
+
+if(i==story.length){
+
+clearInterval(interval);
+
+setTimeout(function(){
+
+document.body.innerHTML=`
+
+<div class="box">
+
+<h1>❤️</h1>
+
+<h2>Bé Ngọc xinh gái ơiiii.</h2>
+
+<br>
+
+<h2>Anh lên SG tuần sau, cho anh mời em đi ăn 1 bữa nhaa </h2>
+
+<br><br>
+
+<button onclick="yes()">Được nè💖</button>
+
+<button onclick="no()">không không 😊</button>
+
+</div>
+
+`;
+
+},3500);
+
+}
+
+},3500);
+
+}
+
+function yes(){
+
+document.body.innerHTML=`
+
+<div class="box">
+
+<h1>🎉🎉🎉</h1>
+
+<h2>Cảm ơn em ❤️</h2>
+
+<br>
+
+<h2>love love loveeee.</h2>
+
+</div>
+
+`;
+
+}
+
+function no(){
+
+document.body.innerHTML=`
+
+<div class="box">
+
+<h1>🌸</h1>
+
+<h2>Không sao cả.</h2>
+
+<br>
+
+<h2>ổn ổn.</h2>
+
+</div>
+
+`;
+
+}
+
+</script>
+
+</body>
+</html>
